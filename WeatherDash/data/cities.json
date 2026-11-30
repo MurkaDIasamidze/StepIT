@@ -1,0 +1,20 @@
+[
+  {
+    "name": "თბილისი",
+    "country": "საქართველო",
+    "latitude": 41.7151,
+    "longitude": 44.8271
+  },
+  {
+    "name": "ბათუმი",
+    "country": "საქართველო",
+    "latitude": 41.6168,
+    "longitude": 41.6367
+  },
+  {
+    "name": "ქუთაისი",
+    "country": "საქართველო",
+    "latitude": 42.2679,
+    "longitude": 42.708
+  }
+]

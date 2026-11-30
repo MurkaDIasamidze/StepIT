@@ -1,0 +1,29 @@
+[
+  {
+    "city_name": "თბილისი",
+    "country": "საქართველო",
+    "temperature": 5.8,
+    "wind_speed": 4.7,
+    "weather_code": 3,
+    "observed_at": "2026-11-30T16:00",
+    "saved_at": "2026-11-30 20:13:18"
+  },
+  {
+    "city_name": "ბათუმი",
+    "country": "საქართველო",
+    "temperature": 9.0,
+    "wind_speed": 12.0,
+    "weather_code": 61,
+    "observed_at": "2026-11-30T16:00",
+    "saved_at": "2026-11-30 20:13:18"
+  },
+  {
+    "city_name": "ქუთაისი",
+    "country": "საქართველო",
+    "temperature": 7.9,
+    "wind_speed": 6.8,
+    "weather_code": 61,
+    "observed_at": "2026-11-30T16:00",
+    "saved_at": "2026-11-30 20:13:18"
+  }
+]
